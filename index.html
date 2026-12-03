@@ -1,0 +1,318 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pravat Kumar Mirdha | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app-shell">
+
+  <aside class="sidebar">
+    <a class="brand" href="#home" data-page="home">
+      <span class="brand-symbol">PK<span>.</span></span>
+      <span class="brand-name">PRAVAT <small>WORLD</small></span>
+    </a>
+
+    <div class="profile-mini">
+      <div class="avatar">PK</div>
+      <div>
+        <strong>Pravat Kumar Mirdha</strong>
+        <span>Frontend Developer</span>
+      </div>
+    </div>
+
+    <p class="nav-caption">MENU</p>
+    <nav class="main-nav">
+      <button class="nav-link active" data-page="home">⌂ Home</button>
+      <button class="nav-link" data-page="about">◎ About</button>
+      <button class="nav-link" data-page="projects">▣ Projects</button>
+      <button class="nav-link" data-page="skills">⌘ Skills</button>
+      <button class="nav-link" data-page="education">▤ Education</button>
+      <button class="nav-link" data-page="achievements">✧ Achievements</button>
+      <button class="nav-link" data-page="contact">↗ Contact</button>
+    </nav>
+
+    <div class="sidebar-bottom">
+      <div class="availability"><span></span> Available for opportunities</div>
+      <a href="https://github.com/pravat0555" target="_blank">GitHub ↗</a>
+      <p>© 2026 Pravat Kumar</p>
+    </div>
+  </aside>
+
+  <main class="main-area">
+    <header class="topbar">
+      <div class="breadcrumb">
+        PORTFOLIO <b>/</b> <strong id="current-page">HOME</strong>
+      </div>
+      <div class="topbar-actions">
+        <span class="time-label">DESIGN • DEVELOP • LEARN</span>
+        <button class="theme-toggle" id="theme-toggle">◐</button>
+      </div>
+    </header>
+
+    <!-- HOME -->
+    <section class="page active" id="home">
+      <div class="home-content">
+        <div class="hero-copy">
+          <div class="eyebrow"><span></span> HELLO, I'M PRAVAT</div>
+          <h1>Building digital<br><em>experiences</em> that<br>make an impact<span class="lime-dot">.</span></h1>
+          <p class="hero-description">
+            I'm an MCA student and aspiring frontend developer
+            who enjoys creating clean, responsive, and
+            user-friendly web experiences.
+          </p>
+          <div class="hero-buttons">
+            <button class="button button-primary" data-go="projects">Explore my work ↗</button>
+            <button class="button button-outline" data-go="contact">Let's connect</button>
+          </div>
+          <div class="hero-meta">
+            <span>BASED IN INDIA</span>
+            <i></i>
+            <span>OPEN TO INTERNSHIPS & ROLES</span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="visual-grid"></div>
+          <div class="visual-ring ring-one"></div>
+          <div class="visual-ring ring-two"></div>
+          <div class="visual-core">
+            <span>PK</span>
+            <small>CREATIVE<br>DEVELOPER</small>
+          </div>
+          <span class="floating-tag tag-one">REACT.JS</span>
+          <span class="floating-tag tag-two">JAVASCRIPT</span>
+          <span class="floating-tag tag-three">UI / UX</span>
+          <div class="visual-index"> PORTFOLIO</div>
+        </div>
+      </div>
+
+      <div class="home-bottom">
+        <div><strong>10+</strong><span>FEATURED PROJECTS</span></div>
+        <div><strong>MCA</strong><span>2025 — 2027</span></div>
+        <div><strong>2026</strong><span>TECH-FEST FINALIST</span></div>
+        <button class="scroll-hint" data-go="about">DISCOVER MORE ↓</button>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="page" id="about">
+      <div class="page-heading">
+        <div class="eyebrow"><span></span> GET TO KNOW ME</div>
+        <h2>About <em>me.</em></h2>
+        <p>A little introduction about me and my interests.</p>
+      </div>
+
+      <div class="about-layout">
+        <div class="about-main">
+          <span class="section-kicker">01 / INTRODUCTION</span>
+          <h3>Curious mind.<br><em>Builder's mindset.</em></h3>
+          <p>
+            I'm Pravat Kumar Mirdha, an MCA student with a strong
+            interest in frontend development and modern web technologies.
+            I enjoy turning ideas into practical, responsive interfaces
+            and continuously improving my development skills.
+          </p>
+          <p>
+            My learning journey combines a foundation in mathematics
+            with hands-on work in web development. I like solving
+            problems, exploring new tools, and building projects
+            that address real-world needs.
+          </p>
+          <div class="about-note">
+            <span>“</span>
+            <p>My goal is to keep learning, build useful products,
+              and create digital experiences that are simple and meaningful.</p>
+          </div>
+        </div>
+
+        <div class="about-facts">
+          <div class="fact-card"><span>LOCATION</span><strong>India</strong></div>
+          <div class="fact-card"><span>EDUCATION</span><strong>Master of Computer Applications</strong></div>
+          <div class="fact-card"><span>FOCUS</span><strong>Frontend Development</strong></div>
+          <div class="fact-card"><span>STATUS</span><strong class="green-text">Open to opportunities</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="page" id="projects">
+      <div class="page-heading">
+        <div class="eyebrow"><span></span> SELECTED WORK</div>
+        <h2>Featured <em>projects.</em></h2>
+        <p>Some projects where I have applied my development skills.</p>
+      </div>
+
+      <div class="projects-list">
+        <article class="project-row">
+          <div class="project-number">01</div>
+          <div class="project-info">
+            <div class="project-type">FULL-STACK WEB APPLICATION</div>
+            <h3>AI Automated Hospital Management System</h3>
+            <p>
+              A hospital management platform with role-based portals
+              for patients, doctors, and administrators. Includes
+              patient records, doctor scheduling, prescriptions,
+              AI-based diet recommendations, and medicine reminders.
+            </p>
+            <div class="tag-list">
+              <span>React</span><span>Node.js</span><span>Express</span>
+              <span>MongoDB</span><span>JWT</span>
+            </div>
+          </div>
+          <a class="project-arrow" href="https://github.com/pravat0555" target="_blank">↗</a>
+        </article>
+
+        <article class="project-row">
+          <div class="project-number">02</div>
+          <div class="project-info">
+            <div class="project-type">WEB APPLICATION</div>
+            <h3>Hostel Management System</h3>
+            <p>
+              A web application designed to simplify hostel administration,
+              including student registration, room allocation, attendance,
+              fee records, and role-based access for students and administrators.
+            </p>
+            <div class="tag-list">
+              <span>React</span><span>JavaScript</span><span>Node.js</span>
+              <span>MongoDB</span><span>CSS</span>
+            </div>
+          </div>
+          <a class="project-arrow" href="https://github.com/pravat0555/Hostel-Management-System" target="_blank">↗</a>
+        </article>
+      </div>
+      <p class="page-footnote">
+        More projects available on
+        <a href="https://github.com/pravat0555" target="_blank">GitHub ↗</a>.
+      </p>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="page" id="skills">
+      <div class="page-heading">
+        <div class="eyebrow"><span></span> MY TOOLKIT</div>
+        <h2>Skills & <em>technologies.</em></h2>
+        <p>Technologies I use while learning and building applications.</p>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-panel">
+          <span class="section-kicker">01 / LANGUAGES</span>
+          <h3>Programming</h3>
+          <div class="skill-items"><span>JavaScript</span><span>Java</span></div>
+        </div>
+        <div class="skill-panel">
+          <span class="section-kicker">02 / FRONTEND</span>
+          <h3>Web interface</h3>
+          <div class="skill-items"><span>HTML5</span><span>CSS3</span><span>React.js</span><span>Tailwind CSS</span></div>
+        </div>
+        <div class="skill-panel">
+          <span class="section-kicker">03 / BACKEND</span>
+          <h3>Server & data</h3>
+          <div class="skill-items"><span>Node.js</span><span>Express.js</span><span>MongoDB</span><span>MySQL</span></div>
+        </div>
+        <div class="skill-panel">
+          <span class="section-kicker">04 / TOOLS</span>
+          <h3>Workflow</h3>
+          <div class="skill-items"><span>Git</span><span>GitHub</span><span>Vercel</span><span>Netlify</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="page" id="education">
+      <div class="page-heading">
+        <div class="eyebrow"><span></span> MY BACKGROUND</div>
+        <h2>Education <em>journey.</em></h2>
+        <p>The academic path that shaped my technical foundation.</p>
+      </div>
+
+      <div class="education-list">
+        <article class="education-item">
+          <div class="education-year">2025 — 2027</div>
+          <div class="education-marker"></div>
+          <div>
+            <span class="section-kicker">POSTGRADUATE</span>
+            <h3>Master of Computer Applications (MCA)</h3>
+            <p>World College of Technology and Management, Gurugram</p>
+            <span class="education-status">CURRENTLY PURSUING</span>
+          </div>
+        </article>
+
+        <article class="education-item">
+          <div class="education-year">2022 — 2025</div>
+          <div class="education-marker"></div>
+          <div>
+            <span class="section-kicker">UNDERGRADUATE</span>
+            <h3>B.Sc. (Hons.) Mathematics</h3>
+            <p>Utkal University</p>
+            <span class="education-status">COMPLETED</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ACHIEVEMENTS -->
+    <section class="page" id="achievements">
+      <div class="page-heading">
+        <div class="eyebrow"><span></span> MILESTONES</div>
+        <h2>Achievements & <em>highlights.</em></h2>
+        <p>Milestones that motivate me to keep learning.</p>
+      </div>
+
+      <div class="achievement-feature">
+        <div class="achievement-star">✳</div>
+        <div>
+          <span class="section-kicker">TECH-FEST • 2026</span>
+          <h3>Tech-Fest 2026 <em>Finalist</em></h3>
+          <p>
+            Recognized as a finalist at Tech-Fest 2026.
+            An encouraging milestone in my journey of learning,
+            collaboration, and building technology-driven solutions.
+          </p>
+        </div>
+        <div class="achievement-year">2026</div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="page" id="contact">
+      <div class="contact-layout">
+        <div class="contact-copy">
+          <div class="eyebrow"><span></span> HAVE A PROJECT OR OPPORTUNITY?</div>
+          <h2>Let's make<br>something <em>great.</em></h2>
+          <p>
+            I'm open to internships, frontend development opportunities,
+            collaborations, and learning experiences. Feel free to reach out.
+          </p>
+        </div>
+
+        <div class="contact-details">
+          <a href="mailto:pravatkumarmirdha@gmail.com">
+            <span>EMAIL</span>
+            <strong>pravatkumarmirdha@gmail.com</strong>
+            <b>↗</b>
+          </a>
+          <a href="https://github.com/pravat0555" target="_blank">
+            <span>GITHUB</span>
+            <strong>github.com/pravat0555</strong>
+            <b>↗</b>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="main-footer">
+      <span>© 2026 PRAVAT KUMAR MIRDHA</span>
+      <span>DESIGNED WITH PURPOSE ✳</span>
+      <span>PORTFOLIO / <strong id="footer-page">HOME</strong></span>
+    </footer>
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
